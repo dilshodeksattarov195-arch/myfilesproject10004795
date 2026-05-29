@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerdelete",
+        "uuid": 44267440,
+        "checksum": "0jub7"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
